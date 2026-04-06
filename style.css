@@ -215,22 +215,61 @@ body {
 .project-item {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 2.5rem 0;
+    align-items: flex-start;
+    padding: 3rem 0;
     border-bottom: 2px solid var(--text-color);
-    cursor: pointer;
-    transition: padding-left 0.4s var(--easing);
+    cursor: default;
+    transition: all 0.4s var(--easing);
+    overflow: hidden;
 }
 
-.project-item:hover {
-    padding-left: 1rem;
+.project-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project-desc {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    max-width: 70ch;
+    opacity: 0.7;
+}
+
+.project-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.project-btn {
+    text-decoration: none;
+    padding: 0.6rem 1.8rem;
+    border: 2px solid var(--text-color);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    transition: all 0.3s var(--easing);
+}
+
+.project-btn:hover {
+    background: var(--text-color);
+    color: var(--bg-light);
 }
 
 .project-info h3 {
     font-size: clamp(1.5rem, 4vw, 3rem);
     font-weight: 700;
     letter-spacing: -0.02em;
-    margin-bottom: 0.5rem;
+    margin: 0;
 }
 
 .project-info span {
@@ -242,33 +281,31 @@ body {
 }
 
 .icon-plus {
+    margin-top: 1rem;
     transition: transform 0.4s var(--easing);
-}
-
-.project-item:hover .icon-plus {
-    transform: rotate(45deg);
 }
 
 #project-preview {
     position: fixed;
     top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) scale(0.8);
-    width: 400px;
-    height: 300px;
+    right: 5%;
+    transform: translateY(-50%) translate(50%, 0) scale(0.8);
+    width: clamp(300px, 40vw, 600px);
+    height: clamp(200px, 30vw, 400px);
     background-size: cover;
     background-position: center;
-    border-radius: 12px;
+    border: 4px solid var(--text-color);
+    border-radius: 20px;
     opacity: 0;
     pointer-events: none;
-    z-index: 50;
-    transition: opacity 0.4s var(--easing), transform 0.4s var(--easing);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    transition: all 0.6s var(--easing);
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.4);
 }
 
 #project-preview.active {
     opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
+    transform: translateY(-50%) translate(0, 0) scale(1.05);
 }
 
 /* Story / About Section */

@@ -8,10 +8,26 @@ document.addEventListener('DOMContentLoaded', () => {
     const sections = document.querySelectorAll('section');
     const navLinks = document.querySelectorAll('.nav-links a');
 
-    // 3. Hover Image Preview Logic (Removed)
+    // 3. Hover Image Preview Logic
     const projectItems = document.querySelectorAll('.project-item');
+    const projectPreview = document.createElement('div');
+    projectPreview.id = 'project-preview';
+    document.body.appendChild(projectPreview);
 
-    // 4. Sticker Logic
+    projectItems.forEach(item => {
+        item.addEventListener('mouseenter', () => {
+            const imgPath = item.getAttribute('data-image');
+            projectPreview.style.backgroundImage = `url(${imgPath})`;
+            projectPreview.classList.add('active');
+            item.querySelector('.icon-plus').style.transform = 'rotate(45deg)';
+        });
+        item.addEventListener('mouseleave', () => {
+            projectPreview.classList.remove('active');
+            item.querySelector('.icon-plus').style.transform = 'rotate(0deg)';
+        });
+    });
+
+    // 4. Sticker Logic (Hidden)
     const stickerLayer = document.getElementById('sticker-layer');
     const stickers = [];
 
