@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajverdhan Singh - Creative Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Dark Mode Toggle -->
+    <button id="dark-mode-toggle" class="magnetic">DARK MODE</button>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+
+    <!-- Background Layers -->
+    <div id="bg-layer">
+        <div id="lush-field"></div>
+        <div id="sol-gradient"></div>
+        <div id="off-white-bg"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <ul class="nav-links">
+            <li id="local-time-li"><span id="local-time">IST: --:--</span></li>
+            <li><a href="#hey" class="active">Hey</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#chat">Chat</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sticker / Interactive Layer -->
+    <div id="sticker-layer">
+        <!-- These will be populated dynamically or purely via CSS -->
+    </div>
+
+    <!-- Main Content -->
+    <main id="content-container">
+
+        <!-- Hero Section -->
+        <section id="hey" class="panel">
+            <div class="hero-content">
+                <p class="subheadline">
+                    Howdy! Meet Rajverdhan Singh, an aspiring software engineer creating dynamic digital experiences
+                    using C++, AI, and Web Tech.
+                </p>
+                <div>
+                    <a href="assets/Rajverdhan_Singh_CV.pdf" download target="_blank" class="cv-btn magnetic">Download CV</a>
+                </div>
+                <h1 class="massive-text">RAJVERDHAN<br>SINGH</h1>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="panel">
+            <div class="story-container">
+                <h2 class="section-title">About Me</h2>
+                <div class="story-content">
+                    <p class="story-text">
+                        I am a versatile B.Tech Computer Science student with a strong foundation in AI development and full-stack engineering. My technical repertoire spans languages like C++ and Python to modern frameworks like React. I have successfully engineered impactful projects, including an AI-driven security system and a personalized fashion stylist. Beyond coding, I am a dedicated problem-solver with a proven track record in technical training and collaborative event management.
+                    </p>
+                    <div id="mock-terminal">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-body" id="terminal-text"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Marquee -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>C++ • Python • React • AI • Wireshark • HTML/CSS • JS • </span>
+                <span>C++ • Python • React • AI • Wireshark • HTML/CSS • JS • </span>
+                <span>C++ • Python • React • AI • Wireshark • HTML/CSS • JS • </span>
+                <span>C++ • Python • React • AI • Wireshark • HTML/CSS • JS • </span>
+            </div>
+        </div>
+
+        <!-- Work Section -->
+        <section id="work" class="panel">
+            <div class="work-container">
+                <h2 class="section-title">Selected Projects</h2>
+                <ul class="project-list">
+                    <li class="project-item" data-image="project1.png">
+                        <div class="project-info">
+                            <h3>AI Based Projector Security System</h3>
+                            <span>Python, Wireshark, AI</span>
+                        </div>
+                        <div class="icon-plus">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                        </div>
+                    </li>
+                    <li class="project-item" data-image="project2.png">
+                        <div class="project-info">
+                            <h3>AI Personal Fashion Stylist</h3>
+                            <span>JavaScript, HTML/CSS, Python</span>
+                        </div>
+                        <div class="icon-plus">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Story Section relocated to about.html -->
+
+        <!-- Chat / Contact Section -->
+        <section id="chat" class="panel">
+            <h2 id="parallax-header">LET'S BUILD SOMETHING.</h2>
+            <div class="chat-container">
+                <button id="connect-btn" class="connect-btn magnetic" data-email="rajchambyal1357@gmail.com">CONNECT</button>
+                <div class="social-icons">
+                    <a href="https://github.com/rajverdhan" target="_blank" class="social-pill magnetic">GitHub</a>
+                    <a href="https://www.linkedin.com/in/rajverdhan-singh" target="_blank" class="social-pill magnetic">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

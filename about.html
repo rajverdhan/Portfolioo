@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Rajverdhan Singh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            animation: fadeIn 0.4s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Ensuring About panel is centered similarly */
+        .about-panel {
+            padding-top: 20vh;
+            justify-content: flex-start;
+        }
+
+        .story-text {
+            font-size: clamp(1.2rem, 2.5vw, 2rem);
+            max-width: 35ch;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Background Layers -->
+    <div id="bg-layer">
+        <div id="lush-field"></div>
+        <div id="sol-gradient"></div>
+        <div id="off-white-bg" style="opacity: 1;"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html#hey">Hey</a></li>
+            <li><a href="index.html#work">Work</a></li>
+            <li><a href="about.html" class="active">About Me</a></li>
+            <li><a href="index.html#chat">Chat</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="content-container">
+        <section class="panel about-panel">
+            <div class="story-container">
+                <h2 class="section-title">About Me</h2>
+                <div class="story-content">
+                    <p class="story-text">
+                        I am a versatile B.Tech Computer Science student with a strong foundation in AI development and
+                        full-stack engineering. My technical repertoire spans languages like C++ and Python to modern
+                        frameworks like React. I have successfully engineered impactful projects, including an AI-driven
+                        security system and a personalized fashion stylist. Beyond coding, I am a dedicated
+                        problem-solver with a proven track record in technical training and collaborative event
+                        management.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
